@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seutreino: protótipo das telas</title>
+  <meta name="description" content="Telas ilustrativas do Seutreino, app de treino de musculação e corrida. Protótipo com dados fictícios.">
+  <style>
+    :root { --fg:#1b1b1b; --muted:#5a5a5a; --accent:#0b6e4f; --bg:#fafaf7; --line:#e3e3dc; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--fg); background:var(--bg); }
+    main { max-width:980px; margin:0 auto; padding:48px 20px 40px; }
+    h1 { font-size:2rem; line-height:1.15; margin:0 0 8px; letter-spacing:-0.02em; }
+    h2 { font-size:1.1rem; margin:0 0 4px; }
+    a { color:var(--accent); }
+    .status { border-left:4px solid var(--accent); padding:10px 14px; background:#eef5f1; margin:16px 0 32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:36px 28px; }
+    figure { margin:0; }
+    figcaption { color:var(--muted); font-size:0.9rem; margin-top:12px; }
+    .phone { width:260px; margin:0 auto; border:8px solid #222; border-radius:30px; background:#fff; overflow:hidden; font-size:13px; line-height:1.4; box-shadow:0 6px 18px rgba(0,0,0,.12); }
+    .bar { background:var(--accent); color:#fff; padding:12px 14px; font-weight:600; font-size:14px; }
+    .bar small { display:block; font-weight:400; opacity:.85; font-size:11px; }
+    .body { padding:12px 14px 16px; min-height:420px; }
+    .step { border:1px solid var(--line); border-left:5px solid #9bb; border-radius:6px; padding:7px 9px; margin:7px 0; display:flex; justify-content:space-between; gap:8px; }
+    .step b { font-size:13px; }
+    .step span { color:var(--muted); font-size:12px; text-align:right; }
+    .warm { border-left-color:#6aa84f; } .hard { border-left-color:#cc4125; } .easy { border-left-color:#3d85c6; }
+    .btn { display:block; text-align:center; background:var(--accent); color:#fff; border-radius:8px; padding:9px; margin-top:12px; font-weight:600; }
+    .btn.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); }
+    .btn.grey { background:#eee; color:#444; }
+    .set { display:grid; grid-template-columns:24px 1fr 1fr 40px; gap:6px; align-items:center; padding:6px 0; border-bottom:1px solid var(--line); }
+    .set i { font-style:normal; color:var(--muted); }
+    .chk { width:22px; height:22px; border:2px solid var(--accent); border-radius:6px; display:inline-block; text-align:center; line-height:18px; color:#fff; background:var(--accent); font-size:13px; }
+    .chk.off { background:#fff; color:transparent; }
+    .timer { text-align:center; font-size:30px; font-weight:700; margin:10px 0 2px; color:var(--accent); }
+    .muted { color:var(--muted); font-size:12px; }
+    .row { display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--line); gap:8px; }
+    .pill { font-size:11px; padding:2px 8px; border-radius:99px; background:#eef5f1; color:var(--accent); white-space:nowrap; }
+    .pill.warn { background:#fdecea; color:#b3261e; } .pill.mid { background:#fff4d6; color:#8a6100; }
+    .bars { display:flex; align-items:flex-end; gap:6px; height:70px; margin:8px 0 2px; }
+    .bars div { flex:1; background:#9fcdb9; border-radius:3px 3px 0 0; }
+    .bars div.cur { background:var(--accent); }
+    footer { color:var(--muted); font-size:0.9rem; border-top:1px solid #ddd; margin-top:48px; padding-top:16px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Protótipo das telas</h1>
+  <p>O que o Seutreino está construindo para o Treinador e o Aluno.</p>
+  <p class="status"><strong>Protótipo ilustrativo.</strong> São desenhos, não o app funcionando. Os nomes, números e treinos são fictícios. As telas podem mudar durante o piloto.</p>
+
+  <div class="grid">
+    <figure>
+      <div class="phone">
+        <div class="bar">Treino de corrida<small>Terça, 3 de março · Aluno: Ana (fictícia)</small></div>
+        <div class="body">
+          <div class="muted">Intervalado · 55 min · 9,5 km</div>
+          <div class="step warm"><b>Aquecimento</b><span>15 min<br>zona 1–2</span></div>
+          <div class="step hard"><b>5 × tiro</b><span>1000 m<br>pace 4:30/km</span></div>
+          <div class="step easy"><b>Recuperação</b><span>2 min trote<br>FC &lt; 140</span></div>
+          <div class="step warm"><b>Desaquecimento</b><span>10 min<br>zona 1</span></div>
+          <div class="btn">Enviar ao Garmin Connect</div>
+          <div class="muted" style="text-align:center;margin-top:8px">Enviado em 2 de março, 18:40</div>
+        </div>
+      </div>
+      <figcaption><strong>Treino de corrida em passos.</strong> O Treinador monta aquecimento, tiros e recuperação com alvo de pace, FC ou zona. Depois de o Aluno autorizar, o treino segue para o Garmin Connect e para o relógio.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="phone">
+        <div class="bar">Treino A: pernas<small>Agachamento livre · 4 séries</small></div>
+        <div class="body">
+          <div class="muted">Alvo: 6 reps · 80% do 1RM · RIR 2</div>
+          <div class="set"><i>1</i><span>80 kg</span><span>6 reps</span><span class="chk">✓</span></div>
+          <div class="set"><i>2</i><span>80 kg</span><span>6 reps</span><span class="chk">✓</span></div>
+          <div class="set"><i>3</i><span>80 kg</span><span>– reps</span><span class="chk off">✓</span></div>
+          <div class="set"><i>4</i><span>80 kg</span><span>– reps</span><span class="chk off">✓</span></div>
+          <div class="timer">01:24</div>
+          <div class="muted" style="text-align:center">descanso · meta 2:00</div>
+          <div class="btn">Registrar série 3</div>
+          <div class="btn alt">Ver vídeo do exercício</div>
+        </div>
+      </div>
+      <figcaption><strong>Execução da musculação.</strong> Registro com um toque, carga em kg ou % do 1RM, RPE/RIR, timer de descanso e vídeo. Funciona sem internet; sincroniza quando a conexão volta.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="phone">
+        <div class="bar">Painel do Treinador<small>Semana de 2 a 8 de março</small></div>
+        <div class="body">
+          <div class="row"><span><b>Ana</b><br><span class="muted">4 de 5 treinos</span></span><span class="pill">em dia</span></div>
+          <div class="row"><span><b>Bruno</b><br><span class="muted">2 de 5 treinos</span></span><span class="pill mid">atenção</span></div>
+          <div class="row"><span><b>Carlos</b><br><span class="muted">carga +38% na semana</span></span><span class="pill warn">alerta</span></div>
+          <div class="muted" style="margin-top:12px">Carga semanal do grupo (PSE × minutos)</div>
+          <div class="bars"><div style="height:45%"></div><div style="height:60%"></div><div style="height:52%"></div><div style="height:70%"></div><div class="cur" style="height:92%"></div></div>
+          <div class="muted">musculação + corrida somadas</div>
+          <div class="btn alt">Comentar no treino do Carlos</div>
+        </div>
+      </div>
+      <figcaption><strong>Painel do Treinador.</strong> Quem treinou, quem faltou e a carga da semana juntando musculação e corrida, com alertas nos limites que o Treinador define. Alunos fictícios.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="phone">
+        <div class="bar">Integrações<small>Controle sobre os seus dados</small></div>
+        <div class="body">
+          <div class="row"><span><b>Garmin Connect</b><br><span class="muted">Conectado em 1 de março</span></span><span class="pill">ativo</span></div>
+          <p class="muted" style="margin:10px 0">O que acontece: treinos de corrida vão ao seu relógio e as corridas concluídas voltam ao app. Só você e seu Treinador veem.</p>
+          <div class="btn grey">Desconectar Garmin</div>
+          <p class="muted" style="margin:8px 0 14px">Ao desconectar, o envio e o recebimento param e as credenciais são apagadas.</p>
+          <div class="row"><span><b>Exportar meus dados</b><br><span class="muted">JSON, CSV, .FIT e PDF</span></span></div>
+          <div class="row"><span><b>Excluir minha conta</b><br><span class="muted">Apaga seus dados em até 30 dias</span></span></div>
+        </div>
+      </div>
+      <figcaption><strong>Integrações e privacidade.</strong> O Aluno conecta e desconecta a Garmin quando quiser, exporta tudo e exclui a conta. A conexão só começa depois da autorização dele no site da Garmin.</figcaption>
+    </figure>
+  </div>
+
+  <p style="margin-top:36px">Garmin e Garmin Connect são marcas da Garmin Ltd. ou de suas subsidiárias. O Seutreino não é afiliado nem endossado pela Garmin.</p>
+
+  <footer>
+    <a href="index.html">Início</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · © 2026 Fabio Cesare Campos
+  </footer>
+</main>
+</body>
+</html>
