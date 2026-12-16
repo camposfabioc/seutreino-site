@@ -19,79 +19,105 @@
     th, td { border:1px solid #ddd; padding:6px 8px; text-align:left; vertical-align:top; }
     th { background:#eef5f1; }
     a { color:var(--accent); }
+    .nav { font-size:0.9rem; color:var(--muted); margin-bottom:24px; }
     footer { color:var(--muted); font-size:0.9rem; border-top:1px solid #ddd; margin-top:48px; padding-top:16px; }
   </style>
 </head>
 <body>
 <main>
+  <nav class="nav"><a href="index.html">Início</a> · <a href="index.html#garmin">Garmin</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a></nav>
 <h1>Política de Privacidade: Seutreino</h1>
 <p>Última atualização: 16/12/2026</p>
-<h2>1. Quem somos</h2>
+<h2 id="resumo-em-linguagem-simples">Resumo em linguagem simples</h2>
+<ul>
+<li>Guardamos só o que o app precisa: cadastro, treinos, atividades e medidas que você ou o seu Treinador registram.</li>
+<li>Peso, frequência cardíaca e esforço são dados de saúde. Só os tratamos com o seu <strong>consentimento</strong>, que você pode retirar quando quiser.</li>
+<li>Só você e o seu Treinador vinculado veem os seus dados.</li>
+<li><strong>Não</strong> vendemos dados, <strong>não</strong> mostramos anúncios e <strong>não</strong> usamos os dados para treinar inteligência artificial.</li>
+<li>Se você conectar a Garmin, enviamos os treinos de corrida à Garmin e recebemos as suas corridas. Você desconecta quando quiser.</li>
+<li>Você pode exportar tudo e excluir a conta a qualquer momento.</li>
+</ul>
+<h2 id="1-quem-somos">1. Quem somos</h2>
 <p>O Seutreino é um aplicativo de código aberto em que um Treinador prescreve treinos de musculação e corrida e o Aluno registra o que executou.</p>
-<p>O <strong>controlador</strong> dos dados tratados na instância oficial (https://camposfabioc.github.io/seutreino-site/ e apps publicados nas lojas) é <strong>Fabio Cesare Campos</strong>, pessoa física.</p>
-<p>Contato para assuntos de privacidade (encarregado): <strong>camposfabioc@gmail.com</strong>. Respondemos em até 15 dias.</p>
+<p>O <strong>controlador</strong> dos dados tratados na instância oficial (https://camposfabioc.github.io/seutreino-site/ e os apps publicados nas lojas) é <strong>Fabio Cesare Campos</strong>, pessoa física.</p>
+<p>Canal para assuntos de privacidade: <strong>camposfabioc@gmail.com</strong>. Respondemos em até 15 dias.</p>
 <p>Quem instala o código em servidor próprio é o controlador dessa instalação. Esta política vale só para a instância oficial.</p>
-<h2>2. Que dados tratamos</h2>
+<h2 id="2-que-dados-tratamos">2. Que dados tratamos</h2>
 <table>
 <tr><th>Dado</th><th>Exemplos</th><th>Quem informa</th></tr>
 <tr><td>Cadastro</td><td>nome, e-mail, foto do perfil (se vier do login Google/Apple)</td><td>você</td></tr>
 <tr><td>Treinos prescritos</td><td>exercícios, séries, cargas, paces, datas</td><td>Treinador</td></tr>
 <tr><td>Atividades</td><td>séries executadas, distância, tempo, ritmo, FC, PSE, comentários</td><td>você, ou importadas do relógio/Health</td></tr>
 <tr><td>Medidas</td><td>peso, 1RM, testes de corrida, FC máxima e de repouso</td><td>você ou o Treinador</td></tr>
-<tr><td>Dados técnicos</td><td>identificador do aparelho para notificações, registros de erro</td><td>o app</td></tr>
+<tr><td>Dados da Garmin</td><td>atividades de corrida concluídas e credenciais de acesso (tokens), se você conectar</td><td>a Garmin, com a sua autorização</td></tr>
+<tr><td>Dados técnicos</td><td>identificador do aparelho para notificações, registros de erro e de acesso</td><td>o app</td></tr>
 </table>
-<p>Peso, frequência cardíaca, esforço e desempenho físico são <strong>dados pessoais sensíveis referentes à saúde</strong> (LGPD, art. 5º, II). Por isso, nós os tratamos <strong>com o seu consentimento específico e destacado</strong> (art. 11, I), pedido na tela de entrada do app.</p>
+<p>Peso, frequência cardíaca, esforço e desempenho físico são <strong>dados pessoais sensíveis referentes à saúde</strong> (LGPD, art. 5º, II).</p>
 <p><strong>Não</strong> coletamos localização GPS em tempo real, contatos, fotos da galeria nem dados de pagamento.</p>
-<h2>3. Para que usamos</h2>
-<ul>
-<li>Mostrar a você e ao seu Treinador os treinos, o histórico e os gráficos de carga.</li>
-<li>Permitir que o Treinador prescreva e acompanhe os seus treinos enquanto houver um Vínculo.</li>
-<li>Enviar as notificações que você ativar (lembrete de treino, comentário, treino concluído).</li>
-<li>Manter o serviço funcionando e seguro (cópias de segurança, correção de erros).</li>
-</ul>
+<h2 id="3-para-que-usamos-e-em-que-base-legal">3. Para que usamos e em que base legal</h2>
+<table>
+<tr><th>Finalidade</th><th>Base legal (LGPD)</th></tr>
+<tr><td>Criar a conta e fazer o app funcionar: mostrar treinos, histórico e gráficos, permitir que o Treinador prescreva e acompanhe enquanto houver Vínculo</td><td>execução de contrato (art. 7º, V)</td></tr>
+<tr><td>Tratar os dados de saúde (peso, FC, esforço, desempenho)</td><td><strong>consentimento específico e destacado</strong> (art. 11, I), pedido na tela de entrada do app</td></tr>
+<tr><td>Enviar as notificações que você ativar</td><td>consentimento (art. 7º, I)</td></tr>
+<tr><td>Segurança, prevenção a fraude e correção de erros</td><td>legítimo interesse (art. 7º, IX)</td></tr>
+<tr><td>Guardar registros de acesso</td><td>obrigação legal (art. 7º, II; Marco Civil da Internet, art. 15)</td></tr>
+</table>
 <p><strong>Não</strong> vendemos dados, <strong>não</strong> exibimos anúncios e <strong>não</strong> usamos os seus dados para perfilamento de marketing.</p>
-<h2>4. Com quem compartilhamos</h2>
+<h3 id="inteligencia-artificial">Inteligência artificial</h3>
+<p><strong>Não usamos dados pessoais, inclusive os da Garmin, para treinar ou melhorar modelos de inteligência artificial, nem os processamos com IA.</strong> Se isso mudar um dia, avisaremos antes, explicaremos a finalidade e só começaremos com o seu consentimento explícito, que você poderá retirar facilmente.</p>
+<h2 id="4-com-quem-compartilhamos">4. Com quem compartilhamos</h2>
 <ul>
 <li><strong>Seu Treinador</strong>, só enquanto existir o Vínculo. Ao desfazer o Vínculo, o Treinador perde o acesso ao seu histórico.</li>
 <li><strong>Operadores</strong> que hospedam o serviço:</li>
 <ul>
-<li>Supabase (banco de dados, login e arquivos), região São Paulo, Brasil;</li>
-<li>Expo (envio de notificações);</li>
-<li>Google e Apple, quando você escolhe entrar com essas contas.</li>
+<li>Supabase (banco de dados, login, arquivos e funções do servidor), região São Paulo, Brasil;</li>
+<li>Expo (envio de notificações, que levam só o texto da notificação e um identificador do aparelho);</li>
+<li>Google e Apple, quando você escolhe entrar com essas contas;</li>
+<li>GitHub (hospedagem deste site, sem dados do app).</li>
 </ul>
 <li><strong>Integrações que você ativar:</strong> Garmin Connect, Apple Health ou Health Connect. Só trocamos dados com eles depois da sua autorização, e você pode revogá-la a qualquer momento.</li>
 <li><strong>Autoridades</strong>, quando houver obrigação legal ou ordem judicial.</li>
 </ul>
-<h3>Transferência internacional</h3>
-<p>Os dados ficam armazenados em servidores no Brasil (São Paulo). Alguns operadores (Supabase, Expo, Google, Apple) são empresas sediadas no exterior e podem acessar dados técnicos para prestar o serviço. Essas transferências se baseiam no seu consentimento específico e nas garantias contratuais desses operadores (LGPD, art. 33).</p>
-<h3>Dados da Garmin (Garmin Connect)</h3>
-<p>Se você conectar a sua conta Garmin Connect, passamos a tratar:</p>
+<h3 id="transferencia-internacional">Transferência internacional</h3>
+<p>Os dados do app ficam armazenados em servidores no Brasil (São Paulo). Alguns operadores (Supabase, Expo, Google, Apple, GitHub) e a Garmin são empresas sediadas no exterior e podem acessar dados técnicos ou os dados da integração para prestar o serviço. Essas transferências se baseiam no seu consentimento específico e nas garantias contratuais desses operadores (LGPD, art. 33).</p>
+<h3 id="dados-da-garmin-garmin-connect">Dados da Garmin (Garmin Connect)</h3>
+<p>Antes de conectar, o app mostra um aviso e pede o seu <strong>consentimento expresso</strong> para transferir dados à Garmin. Se você aceitar:</p>
 <ul>
-<li><strong>o que enviamos à Garmin:</strong> os treinos de corrida que o seu Treinador prescreveu (os treinos de musculação não são enviados);</li>
-<li><strong>o que recebemos da Garmin:</strong> as suas atividades de corrida concluídas (resumo, voltas, ritmo e frequência cardíaca) e as credenciais de acesso (tokens) que você autorizou.</li>
+<li><strong>O que enviamos à Garmin:</strong> os treinos de corrida que o seu Treinador prescreveu (os treinos de musculação não são enviados). Eles aparecem no seu calendário do Garmin Connect e no relógio.</li>
+<li><strong>O que recebemos da Garmin:</strong> as suas atividades de corrida concluídas (resumo, voltas, ritmo, frequência cardíaca e o modelo do relógio) e as credenciais de acesso (tokens) que você autorizou.</li>
+<li><strong>Para que serve:</strong> mostrar a atividade a você e ao Treinador vinculado a você e compará-la com o treino prescrito.</li>
+<li><strong>Como funciona:</strong> a conexão usa a autorização oficial da Garmin. <strong>Nunca pedimos a sua senha da Garmin.</strong></li>
+<li><strong>Depois de enviados, os dados passam a ser tratados também pela Garmin</strong>, conforme a <a href="https://www.garmin.com/privacy/connect">Política de Privacidade do Garmin Connect</a>.</li>
+<li>Você não deve conectar a sua conta Garmin se estiver proibido de enviar esses dados (por exemplo, por regra do seu trabalho ou de um contrato).</li>
+<li>Não vendemos esses dados, não os usamos para publicidade e não os usamos com inteligência artificial. Só você e o seu Treinador vinculado os veem. Eles ficam no Supabase, região São Paulo.</li>
 </ul>
-<p>Esses dados servem só para mostrar a atividade a você e ao Treinador vinculado a você e compará-la com o treino prescrito. <strong>Não</strong> os vendemos, <strong>não</strong> os usamos para publicidade e <strong>não</strong> os usamos para treinar ou melhorar modelos de inteligência artificial. Ficam armazenados no Supabase (região São Paulo). Só você e o seu Treinador vinculado os veem.</p>
-<p>Você desconecta a Garmin a qualquer momento no app. Isso apaga os tokens e interrompe o envio e o recebimento de dados. As atividades já importadas continuam no seu histórico até você pedir a exclusão delas (no app ou pelo e-mail abaixo) ou excluir a conta. O Seutreino não é afiliado nem endossado pela Garmin.</p>
-<h2>5. Por quanto tempo guardamos</h2>
+<p><strong>Como desconectar.</strong> Você pode desconectar a Garmin a qualquer momento no app, ou retirando a autorização no próprio Garmin Connect. Ao desconectar pelo app, apagamos os tokens, <strong>revogamos o registro do seu usuário na Garmin</strong> e interrompemos o envio e o recebimento de dados. As atividades já importadas continuam no seu histórico até você pedir a exclusão delas (no app ou pelo e-mail acima) ou excluir a conta. Se você excluir a conta, também revogamos o registro na Garmin.</p>
+<p>O Seutreino não é afiliado nem endossado pela Garmin. Garmin e Garmin Connect são marcas da Garmin Ltd. ou de suas subsidiárias.</p>
+<h2 id="5-por-quanto-tempo-guardamos">5. Por quanto tempo guardamos</h2>
 <p>Enquanto a sua conta existir. Ao excluir a conta, apagamos os seus dados em até 30 dias, inclusive das cópias de segurança no ciclo seguinte. Ficam só os registros que a lei nos obriga a guardar: registros de acesso por 6 meses (Marco Civil da Internet, art. 15).</p>
-<h2>6. Seus direitos (LGPD, art. 18)</h2>
+<h2 id="6-seus-direitos-lgpd-art-18">6. Seus direitos (LGPD, art. 18)</h2>
 <p>Dentro do app ou pelo e-mail camposfabioc@gmail.com, você pode:</p>
 <ul>
-<li>confirmar e acessar os seus dados;</li>
+<li>confirmar que tratamos seus dados e acessá-los;</li>
 <li>corrigir dados incompletos ou errados;</li>
 <li><strong>exportar tudo</strong> (JSON, CSV, arquivos <code>.FIT</code> originais e PDF), de graça;</li>
 <li><strong>excluir a conta</strong> e os dados;</li>
-<li>revogar o consentimento. Sem ele, não conseguimos guardar dados de saúde, então a conta é encerrada;</li>
+<li>pedir a anonimização, o bloqueio ou a eliminação de dados desnecessários, e se opor a um tratamento;</li>
+<li><strong>retirar o consentimento a qualquer momento</strong>, de forma tão fácil quanto foi dado (por exemplo, desconectando a Garmin). Sem o consentimento para os dados de saúde, não conseguimos guardá-los, então a conta é encerrada;</li>
 <li>saber com quem compartilhamos;</li>
 <li>reclamar à ANPD (gov.br/anpd).</li>
 </ul>
-<h2>7. Idade mínima</h2>
+<h2 id="7-idade-minima">7. Idade mínima</h2>
 <p>O Seutreino é destinado a maiores de 18 anos. Não é permitido o cadastro de menores de 18 anos.</p>
-<h2>8. Segurança</h2>
-<p>Conexões criptografadas (HTTPS), controle de acesso por linha no banco (cada pessoa só lê o que lhe é permitido), senhas guardadas só como hash pelo provedor de login e o código aberto para auditoria. Se houver um incidente de segurança com risco relevante, avisamos você e a ANPD.</p>
-<h2>9. Mudanças nesta política</h2>
-<p>Avisamos no app antes de qualquer mudança que afete o uso dos seus dados. Se a mudança exigir novo consentimento, pedimos de novo.</p>
-  <footer><a href="index.html">Início</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · © 2026 Fabio Cesare Campos</footer>
+<h2 id="8-seguranca">8. Segurança</h2>
+<p>Conexões criptografadas (HTTPS), controle de acesso por linha no banco (cada pessoa só lê o que lhe é permitido), senhas guardadas só como hash pelo provedor de login e o código aberto para auditoria.</p>
+<p>Se houver um incidente de segurança com risco ou dano relevante, avisamos você e a ANPD em até 3 dias úteis do momento em que soubermos. Se envolver dados vindos da Garmin, avisamos também a Garmin, em até 24 horas.</p>
+<h2 id="9-este-site">9. Este site</h2>
+<p>Este site não usa cookies, não usa ferramentas de análise nem anúncios. A hospedagem (GitHub Pages) pode registrar o endereço IP de quem acessa, como qualquer servidor web, para operar o serviço.</p>
+<h2 id="10-mudancas-nesta-politica">10. Mudanças nesta política</h2>
+<p>Avisamos no app antes de qualquer mudança que afete o uso dos seus dados. Se a mudança exigir novo consentimento, pedimos de novo. A data no topo mostra a última atualização.</p>
+  <footer><a href="index.html">Início</a> · <a href="index.html#garmin">Garmin</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · © 2026 Fabio Cesare Campos</footer>
 </main>
 </body>
 </html>

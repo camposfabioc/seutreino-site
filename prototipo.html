@@ -13,6 +13,9 @@
     h1 { font-size:2rem; line-height:1.15; margin:0 0 8px; letter-spacing:-0.02em; }
     h2 { font-size:1.1rem; margin:0 0 4px; }
     a { color:var(--accent); }
+    .nav { font-size:0.9rem; color:var(--muted); margin-bottom:24px; }
+    .attr { margin-top:12px; padding-top:8px; border-top:1px solid var(--line); font-size:11px; color:var(--muted); text-align:center; }
+    .consent { display:flex; gap:8px; align-items:flex-start; margin:10px 0; }
     .status { border-left:4px solid var(--accent); padding:10px 14px; background:#eef5f1; margin:16px 0 32px; }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:36px 28px; }
     figure { margin:0; }
@@ -45,6 +48,7 @@
 </head>
 <body>
 <main>
+  <nav class="nav"><a href="index.html">Início</a> · <a href="index.html#garmin">Garmin</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a></nav>
   <h1>Protótipo das telas</h1>
   <p>O que o Seutreino está construindo para o Treinador e o Aluno.</p>
   <p class="status"><strong>Protótipo ilustrativo.</strong> São desenhos, não o app funcionando. Os nomes, números e treinos são fictícios. As telas podem mudar durante o piloto.</p>
@@ -114,12 +118,45 @@
       </div>
       <figcaption><strong>Integrações e privacidade.</strong> O Aluno conecta e desconecta a Garmin quando quiser, exporta tudo e exclui a conta. A conexão só começa depois da autorização dele no site da Garmin.</figcaption>
     </figure>
+
+    <figure>
+      <div class="phone">
+        <div class="bar">Conectar Garmin<small>Antes de começar</small></div>
+        <div class="body">
+          <p style="margin:0 0 8px"><b>Seus dados serão enviados à Garmin.</b></p>
+          <div class="row"><span><b>Enviamos</b><br><span class="muted">os treinos de corrida que o seu Treinador prescreveu</span></span></div>
+          <div class="row"><span><b>Recebemos</b><br><span class="muted">suas corridas concluídas: resumo, voltas, ritmo e FC</span></span></div>
+          <div class="row"><span><b>Para quê</b><br><span class="muted">levar o treino ao relógio e comparar o planejado com o feito</span></span></div>
+          <p class="muted" style="margin:8px 0">Na Garmin, os dados seguem a <u>Política de Privacidade do Garmin Connect</u>. Não conecte se estiver proibido de enviar esses dados. Nunca pedimos a sua senha da Garmin.</p>
+          <div class="consent"><span class="chk off">✓</span><span>Autorizo o Seutreino a enviar e receber esses dados. Posso desconectar a qualquer momento.</span></div>
+          <div class="btn">Autorizar na Garmin</div>
+          <div class="btn grey">Agora não</div>
+        </div>
+      </div>
+      <figcaption><strong>Consentimento para a Garmin.</strong> Aviso claro do que é enviado e recebido, link para a política da Garmin e consentimento expresso antes de qualquer conexão. A autorização acontece no site da Garmin.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="phone">
+        <div class="bar">Corrida concluída<small>Terça, 3 de março · Ana (fictícia)</small></div>
+        <div class="body">
+          <div class="muted">Planejado × executado</div>
+          <div class="row"><span><b>Tiros 5 × 1000 m</b><br><span class="muted">alvo 4:30/km</span></span><span class="pill">4:28 médio</span></div>
+          <div class="row"><span><b>Distância</b><br><span class="muted">alvo 9,5 km</span></span><span class="pill">9,7 km</span></div>
+          <div class="row"><span><b>FC média</b><br><span class="muted">zona 4 nos tiros</span></span><span class="pill">168 bpm</span></div>
+          <div class="muted" style="margin-top:12px">Volta 3: 4:31 · 170 bpm</div>
+          <div class="btn alt">Comentar com o Treinador</div>
+          <div class="attr">Dados da atividade: Garmin Forerunner 265<br>via Garmin Connect</div>
+        </div>
+      </div>
+      <figcaption><strong>Atividade vinda da Garmin.</strong> Toda tela que mostra dado da Garmin traz a atribuição ao Garmin Connect e ao modelo do relógio, como pedem as diretrizes de marca da Garmin. Modelo e números fictícios.</figcaption>
+    </figure>
   </div>
 
   <p style="margin-top:36px">Garmin e Garmin Connect são marcas da Garmin Ltd. ou de suas subsidiárias. O Seutreino não é afiliado nem endossado pela Garmin.</p>
 
   <footer>
-    <a href="index.html">Início</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · © 2026 Fabio Cesare Campos
+    <a href="index.html">Início</a> · <a href="index.html#garmin">Garmin</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · © 2026 Fabio Cesare Campos
   </footer>
 </main>
 </body>

@@ -17,11 +17,17 @@
     li { margin:4px 0; }
     .status { border-left:4px solid var(--accent); padding:10px 14px; background:#eef5f1; }
     a { color:var(--accent); }
+    .nav { font-size:0.9rem; color:var(--muted); margin-bottom:24px; }
+    .docs { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:12px 0; }
+    .docs a { display:block; border:1px solid #ddd; border-radius:8px; padding:12px 14px; text-decoration:none; background:#fff; }
+    .docs a strong { display:block; }
+    .docs a span { color:var(--muted); font-size:0.9rem; }
     footer { color:var(--muted); font-size:0.9rem; border-top:1px solid #ddd; margin-top:48px; padding-top:16px; }
   </style>
 </head>
 <body>
 <main>
+  <nav class="nav"><a href="index.html">Início</a> · <a href="#garmin">Garmin</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a></nav>
   <h1>Seutreino</h1>
   <p class="tag">Musculação e corrida no mesmo app. Grátis e de código aberto.</p>
 
@@ -37,7 +43,7 @@
     <li><strong>Seus dados são seus:</strong> exportação completa e grátis, e você leva tudo se trocar de Treinador.</li>
   </ul>
 
-  <h2>Integração com a Garmin</h2>
+  <h2 id="garmin">Integração com a Garmin</h2>
   <p>O Seutreino usa o Garmin Connect para duas coisas, sempre com a autorização do Aluno:</p>
   <ul>
     <li><strong>Enviar ao relógio</strong> os treinos de corrida que o Treinador prescreveu (aquecimento, tiros, recuperação, com alvo de pace, FC ou zona).</li>
@@ -50,23 +56,27 @@
     <li>Depois da corrida, a atividade volta ao Seutreino e é comparada com o treino.</li>
     <li>A qualquer momento o Aluno toca em <em>Desconectar</em>: o envio e o recebimento param e as credenciais são apagadas.</li>
   </ol>
-  <p>Só o Aluno e o Treinador vinculado a ele veem esses dados. Não os vendemos e não os usamos para anúncios nem para treinar modelos de inteligência artificial. Treinos de musculação não vão para a Garmin. Detalhes na <a href="privacidade.html">política de privacidade</a>.</p>
+  <p>Só o Aluno e o Treinador vinculado a ele veem esses dados. Não os vendemos e não os usamos para anúncios nem para treinar modelos de inteligência artificial. Treinos de musculação não vão para a Garmin. Antes de conectar, o app pede o consentimento do Aluno, e ao desconectar revogamos o acesso também na Garmin. Veja as telas no <a href="prototipo.html">protótipo</a> e os detalhes na <a href="privacidade.html#dados-da-garmin-garmin-connect">política de privacidade</a>.</p>
   <p class="status"><strong>Situação:</strong> a integração depende da aprovação do programa de desenvolvedores da Garmin e ainda não está ativa. O Seutreino não é afiliado nem endossado pela Garmin. Garmin e Garmin Connect são marcas da Garmin Ltd. ou de suas subsidiárias.</p>
 
-  <h2>Veja o protótipo</h2>
-  <p>Telas ilustrativas do que estamos construindo: <a href="prototipo.html">ver o protótipo</a>.</p>
+  <h2>Documentos</h2>
+  <div class="docs">
+    <a href="prototipo.html"><strong>Protótipo das telas</strong><span>Como o app vai ficar, com dados fictícios.</span></a>
+    <a href="privacidade.html"><strong>Política de privacidade</strong><span>Que dados tratamos, por quê, e os seus direitos.</span></a>
+    <a href="termos.html"><strong>Termos de uso</strong><span>As regras para usar o Seutreino.</span></a>
+  </div>
 
   <h2>Por que é grátis</h2>
   <p>Tudo o que não gera custo para manter é gratuito, sem anúncios e sem venda de dados. O projeto se sustenta com apoiadores voluntários, que não ganham nenhuma funcionalidade exclusiva.</p>
 
   <h2>Código aberto</h2>
-  <p>O código é publicado sob a licença AGPL-3.0. O repositório abre junto com o lançamento do piloto.</p>
+  <p>O código é publicado sob a licença AGPL-3.0. O repositório abre junto com o lançamento do piloto. As regras de uso estão nos <a href="termos.html">termos de uso</a>.</p>
 
   <h2>Quem mantém</h2>
-  <p>Fabio Cesare Campos, desenvolvedor e Aluno do piloto. Contato: <a href="mailto:camposfabioc@gmail.com">camposfabioc@gmail.com</a>.</p>
+  <p>Fabio Cesare Campos, desenvolvedor e Aluno do piloto. Contato: <a href="mailto:camposfabioc@gmail.com">camposfabioc@gmail.com</a>. Assuntos de privacidade seguem a <a href="privacidade.html">política de privacidade</a>.</p>
 
   <footer>
-    <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> ·
+    <a href="#garmin">Garmin</a> · <a href="prototipo.html">Protótipo</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> ·
     © 2026 Fabio Cesare Campos
   </footer>
 </main>
